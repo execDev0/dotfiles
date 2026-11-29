@@ -3,6 +3,9 @@
 (column-number-mode 1)
 (xterm-mouse-mode 1)
 
+;; Display line numbers globally
+(global-display-line-numbers-mode 1)
+
 ;; Completely disable ~ backup files
 (setq make-backup-files nil)
 
