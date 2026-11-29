@@ -1,8 +1,14 @@
-# dotfiles
-My dotfiles that I use in programs / Linux / WSL2.
+# Dotfiles
 
-## Programs i use
-- neovim (Manual/Latest)
-- emacs-nox
+Personal editor configuration files used on Linux and WSL2 for university coursework. Configurations will be updated over time as workflows evolve.
 
-Files will be changed in the future.
+## Editors & Tools
+
+- **Neovim** (latest / source build) — configured via `.config/nvim/init.lua` and `.config/nvim/nvim-pack-lock.json`
+- **Emacs (`emacs-nox`)** — configured via `.emacs.d/init.el`
+
+## Repository Layout
+
+- `.config/nvim/init.lua` — Neovim settings, `clangd` LSP setup, and `nvim-autopairs`
+- `.config/nvim/nvim-pack-lock.json` — pinned plugin revisions
+- `.emacs.d/init.el` — Emacs UI, `wombat` theme, `electric-pair-mode`, backup settings, and C helpers
