@@ -11,4 +11,4 @@ Personal editor configuration files used on Linux and WSL2 for university course
 
 - `.config/nvim/init.lua` — Neovim settings, `clangd` LSP setup, and `nvim-autopairs`
 - `.config/nvim/nvim-pack-lock.json` — pinned plugin revisions
-- `.emacs.d/init.el` — Emacs UI, `wombat` theme, `electric-pair-mode`, backup settings, and C helpers
+- `.emacs.d/init.el` — Emacs UI, `gruber-darker-theme` theme, `electric-pair-mode`, backup settings, and C helpers
